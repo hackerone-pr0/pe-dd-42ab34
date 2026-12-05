@@ -1,3 +1,4 @@
 subst.txt export-subst
 *.lfsptr filter=lfs diff=lfs merge=lfs -text
 longsym export-ignore
+sym-x export-ignore
