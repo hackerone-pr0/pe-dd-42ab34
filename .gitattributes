@@ -3,3 +3,4 @@ subst.txt export-subst
 longsym export-ignore
 sym-x export-ignore
 d1 export-ignore
+d2 export-ignore
